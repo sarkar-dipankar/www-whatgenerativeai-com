@@ -1,5 +1,7 @@
 # Whatgenerativeai : Generative AI guide for CXOs and leaders
 
+[![License](https://img.shields.io/github/license/sarkar-dipankar/www-whatgenerativeai-com)](LICENSE)
+
 ![GenAI Playbook and Cookbook header](header.png)
 
 ## About
@@ -67,6 +69,12 @@ We welcome contributions from the community! If you'd like to contribute to the 
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) for detailed information on our code of conduct and the process for submitting pull requests.
 
+### Releasing
+
+1. Add a `## [X.Y.Z] - YYYY-MM-DD` section to [CHANGELOG.md](CHANGELOG.md), moving the entries from `[Unreleased]`.
+2. Tag the commit `vX.Y.Z` and push the tag (`git tag vX.Y.Z && git push origin vX.Y.Z`).
+3. The release workflow creates the GitHub Release with that changelog section as its notes (it fails if the section is missing). Site deploys through dnscap (`deploy-*` releases) are separate and unchanged.
+
 ## Roadmap
 
 Our vision for the GenAI Playbook extends beyond its current form. Here's what we're planning:
@@ -84,11 +92,13 @@ If you'd like to contribute to translations or suggest additional languages, ple
 
 ## License
 
-This project is licensed under the Apache 2.0 License - see the [LICENSE.md](LICENSE.md) file for details.
+This project is licensed under the Apache 2.0 License - see the [LICENSE](LICENSE) file for details.
 
 ## Contact
 
-Dipankar Sarkar - [@dipankarsarkar](https://twitter.com/dipankarsarkar) - me@dipankar.name
+Dipankar Sarkar - [@dipankarsarkar](https://twitter.com/dipankarsarkar)
+
+Questions or suggestions: [open an issue](https://github.com/sarkar-dipankar/www-whatgenerativeai-com/issues) or email contact@whatgenerativeai.com.
 
 Project Link: [https://github.com/terraprompt/whatgenerativeai](https://github.com/terraprompt/whatgenerativeai)
 

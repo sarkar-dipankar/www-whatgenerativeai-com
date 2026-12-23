@@ -19,7 +19,6 @@ export const SITE = {
   description:
     "The open-source GenAI Playbook: a practical, executive guide to implementing Generative AI in your organization. Strategy, security, people, data, and real-world use cases — in 10 languages.",
   author: "Dipankar Sarkar",
-  email: "me@dipankar.name",
   twitter: "@dipankarsarkar",
   github: "https://github.com/terraprompt/whatgenerativeai",
 };
